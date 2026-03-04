@@ -282,7 +282,7 @@ export const Form = (props: FormProps) => {
 		isMounted.current = true;
 		return () => {
 			isMounted.current = false;
-		}
+		};
 	}, []);
 
 	useEffect(() => {
@@ -323,8 +323,6 @@ export const Form = (props: FormProps) => {
 				if (typeof formSource === 'string') {
 					instance.src = formSource;
 				} else if (typeof formSource === 'object') {
-					instance.form = formSource;
-
 					if (url) {
 						instance.url = url;
 					}
